@@ -1,0 +1,7 @@
+{
+  "name": "MemeVibe",
+  "description": "An intelligent meme generator that uses Gemini to analyze images for funny captions and allows natural language image editing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
